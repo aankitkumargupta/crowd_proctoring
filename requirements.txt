@@ -1,0 +1,19 @@
+# ── Core detection & tracking ──
+ultralytics>=8.4.0        # YOLO11 + ByteTrack
+opencv-python>=4.8.0
+numpy>=1.24
+
+# ── API server ──
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9   # required for FastAPI file uploads
+
+# ── Number plate OCR (optional — set config.ANPR_ENABLED = False to skip) ──
+easyocr>=1.7.0
+
+# ── Data utilities ──
+pandas>=2.0
+pyarrow>=16.0
+
+# ── Original Streamlit POC (keep if you still want to run app.py) ──
+streamlit>=1.37.0
