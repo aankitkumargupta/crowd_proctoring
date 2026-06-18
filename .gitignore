@@ -1,1 +1,6 @@
-.__pycache__/\n*.pyc\nenv/\nvenv/\n.venv/\nmodels/yolo11n.pt\nuploads/*.mp4\n.vscode/\n.idea/
+__pycache__/
+*.pyc
+models/yolo11n.pt
+uploads/*.mp4
+.vscode/
+.idea/
